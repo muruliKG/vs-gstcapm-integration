@@ -1,0 +1,4 @@
+BillingDocument,SDDocumentCategory,eVATStatus,BillingCategory,BillingType,CreatedBy,CreatedOn,Time,ChangedOn,Cancelled
+100001,A,Pending,F2,F2,USER1,2026-02-01,10:30:00,2026-02-01T10:30:00,false
+100002,B,Completed,F2,F2,USER2,2026-02-05,14:45:00,2026-02-05T14:45:00,false
+100003,C,Error,F1,F1,USER3,2026-02-10,09:15:00,2026-02-10T09:15:00,true
